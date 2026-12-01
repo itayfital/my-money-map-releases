@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>My Money Map – הורדה</title>
+<style>
+:root{--bg:#f5f7fa;--card:#fff;--fg:#111827;--fg2:#4b5565;--mut:#6b7280;--line:#e5e7eb;--acc:#0e7490;--acc-fg:#fff;--ok:#117036;--off:#cbd5e1}
+@media (prefers-color-scheme:dark){:root{--bg:#0b0d14;--card:#11141c;--fg:#eef0f5;--fg2:#a3a9b8;--mut:#8890a4;--line:#23262d;--acc:#22b8d6;--acc-fg:#0b0d14;--ok:#4cc38a;--off:#2a2f3a}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.6 -apple-system,system-ui,"Segoe UI",Arial,sans-serif}
+main{max-width:640px;margin:0 auto;padding:40px 16px 64px}
+.brand{display:flex;align-items:center;gap:12px;margin-bottom:28px}
+.brand svg{width:44px;height:44px;flex:none}
+.brand b{font-size:22px;font-weight:600}
+h1{font-size:26px;line-height:1.3;margin:0 0 8px;font-weight:600}
+.lead{color:var(--fg2);margin:0 0 28px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px;margin-bottom:16px}
+.card h2{font-size:15px;font-weight:600;color:var(--fg2);margin:0 0 12px}
+.req{display:grid;grid-template-columns:auto 1fr;gap:12px;padding:14px 0;border-top:1px solid var(--line);cursor:pointer}
+.req:first-of-type{border-top:0;padding-top:4px}
+.req input{width:22px;height:22px;margin:3px 0 0;accent-color:var(--acc);cursor:pointer}
+.req .t{font-weight:600}
+.req .how{color:var(--mut);font-size:15px;margin-top:2px}
+.btn{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;min-height:52px;border-radius:12px;border:0;font:600 17px/1 inherit;font-family:inherit;text-decoration:none;background:var(--acc);color:var(--acc-fg);cursor:pointer;transition:opacity .15s}
+.btn[aria-disabled="true"]{background:var(--off);color:var(--mut);cursor:not-allowed}
+.hint{color:var(--mut);font-size:14px;text-align:center;margin:10px 0 0}
+ol.steps{list-style:none;margin:0;padding:0;counter-reset:s}
+ol.steps li{counter-increment:s;display:grid;grid-template-columns:32px 1fr;gap:12px;padding:12px 0;border-top:1px solid var(--line)}
+ol.steps li:first-child{border-top:0;padding-top:2px}
+ol.steps li::before{content:counter(s);width:28px;height:28px;border-radius:50%;background:var(--acc);color:var(--acc-fg);display:grid;place-items:center;font-weight:600;font-size:15px}
+ol.steps b{display:block;font-weight:600}
+ol.steps span{display:block;color:var(--fg2);font-size:15px;margin-top:2px}
+.facts{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.facts li{display:grid;grid-template-columns:22px 1fr;gap:10px;color:var(--fg);font-size:16px}
+.facts li::before{content:"✓";color:var(--ok);font-weight:700}
+.support{margin-top:14px;padding-top:14px;border-top:1px solid var(--line);font-size:16px}
+a.mail{color:var(--acc)}
+</style>
+</head>
+<body>
+<main>
+  <div class="brand">
+    <svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#eef7f8"/><circle cx="32" cy="32" r="18" fill="none" stroke="#0e7490" stroke-width="7" stroke-dasharray="70 44"/><circle cx="32" cy="32" r="18" fill="none" stroke="#22b8d6" stroke-width="7" stroke-dasharray="30 84" stroke-dashoffset="-74"/><path d="M20 40l8-8 6 5 10-12" fill="none" stroke="#111827" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    <b>My Money Map</b>
+  </div>
+  <h1>הורדת My Money Map</h1>
+  <p class="lead">התמונה המלאה של הכסף שלך, במקום אחד, על המחשב שלך בלבד.</p>
+
+  <section class="card">
+    <h2>לפני ההורדה: סמן שכל אחד מאלה נכון אצלך</h2>
+    <label class="req"><input type="checkbox" class="rq"><div><div class="t">יש לי מק עם שבב של אפל (M1 ומעלה)</div><div class="how">איפה בודקים: תפריט התפוח  ← «אודות המק הזה». בשורה «שבב» כתוב Apple M1, M2, M3 או M4.</div></div></label>
+    <label class="req"><input type="checkbox" class="rq"><div><div class="t">יש לי macOS 13 ומעלה</div><div class="how">איפה בודקים: באותו חלון «אודות המק הזה», בשורה macOS: המספר הוא 13 ומעלה (Ventura, Sonoma, Sequoia או Tahoe).</div></div></label>
+    <label class="req"><input type="checkbox" class="rq"><div><div class="t">אני מחובר עם משתמש מנהל במק</div><div class="how">איפה בודקים: הגדרות המערכת ← «משתמשים וקבוצות». מתחת לשם שלך כתוב «מנהל».</div></div></label>
+  </section>
+
+  <a class="btn" id="dl" href="https://github.com/itayfital/my-money-map-releases/releases/download/download/My-Money-Map.dmg" aria-disabled="true" role="button">הורדה (כ־320MB)</a>
+  <p class="hint" id="hint">הכפתור נפתח אחרי שסימנת את שלוש השורות. בלי שלושתן האפליקציה לא תעבוד אצלך.</p>
+
+  <section class="card" style="margin-top:24px">
+    <h2>אחרי ההורדה: 4 צעדים, פעם אחת</h2>
+    <ol class="steps">
+      <li><div><b>גוררים לתיקיית היישומים</b><span>פותחים את הקובץ שירד, וגוררים את My Money Map לתיקייה «Applications» שבחלון.</span></div></li>
+      <li><div><b>פותחים פעם ראשונה</b><span>פותחים את My Money Map מתיקיית היישומים. המק יגיד שהוא לא יכול לפתוח אותה — לוחצים «סיום».</span></div></li>
+      <li><div><b>מאשרים בהגדרות</b><span>הגדרות המערכת ← פרטיות ואבטחה ← גוללים למטה ← «פתח בכל זאת» ← מאשרים בסיסמה או ב־Touch ID.</span></div></li>
+      <li><div><b>ממשיכים באפליקציה</b><span>האפליקציה נפתחת ומלווה אותך משם: שם, סיסמה לאפליקציה, וחיבור החשבונות.</span></div></li>
+    </ol>
+  </section>
+  <section class="card">
+    <h2>טוב לדעת</h2>
+    <ul class="facts">
+      <li><span>הסיסמאות לבנק נשמרות רק במחזיק המפתחות של המק שלך.</span></li>
+      <li><span>שום סכום או סיסמה לא יוצאים מהמחשב.</span></li>
+      <li><span>העדכונים מגיעים לבד.</span></li>
+    </ul>
+    <p class="support"><span>נתקעת? כתוב לי:</span> <a class="mail" href="mailto:itayfital@gmail.com">itayfital@gmail.com</a></p>
+  </section>
+</main>
+<script>
+(function(){
+  var boxes=[].slice.call(document.querySelectorAll('.rq')),dl=document.getElementById('dl');
+  function sync(){var ok=boxes.every(function(b){return b.checked});dl.setAttribute('aria-disabled',ok?'false':'true');}
+  boxes.forEach(function(b){b.addEventListener('change',sync)});
+  dl.addEventListener('click',function(e){if(dl.getAttribute('aria-disabled')==='true'){e.preventDefault();document.getElementById('hint').focus&&document.getElementById('hint').scrollIntoView({block:'center'});}});
+  sync();
+})();
+</script>
+</body>
+</html>
